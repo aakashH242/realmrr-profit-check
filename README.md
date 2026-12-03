@@ -12,7 +12,7 @@ npx skills add aakashH242/realmrr-profit-check --skill realmrr-profit-check
 
 Then connect your agent to the RealMRR MCP server at `https://founder.realmrr.app/mcp`. Sign in to RealMRR first. Use read access to ask questions about your finances. Enable write access if you want your agent to make changes.
 
-[Open RealMRR](https://founder.realmrr.app/) · [Connect an MCP client](https://realmrr.app/blog/how-to-connect-cursor-claude-desktop-live-revenue-profit-mcp) · [Read the skill](skills/realmrr-profit-check/SKILL.md)
+[Open RealMRR](https://founder.realmrr.app/) · [Connect an MCP client](https://realmrr.app/docs/mcp) · [Read the skill](skills/realmrr-profit-check/SKILL.md)
 
 ## Try it
 
