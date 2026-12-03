@@ -6,7 +6,7 @@ metadata:
   version: "0.1.0"
 ---
 
-# What Did I Keep?
+# How much did I make?
 
 RealMRR tracks sales, expenses, and profit for each product. It imports sales and costs from connected accounts. Users can record bills those accounts miss.
 

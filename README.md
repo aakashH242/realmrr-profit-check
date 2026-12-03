@@ -1,4 +1,4 @@
-# What Did I Keep?
+# How much did I make?
 
 An Agent Skill for RealMRR. Ask your agent what each product kept after fees, refunds, and bills. It can also help you set up a product, connect accounts, record expenses, and keep your workspace up to date.
 
@@ -16,7 +16,7 @@ Then connect your agent to the RealMRR MCP server at `https://founder.realmrr.ap
 
 ## Try it
 
-- “What did I keep last month, and which costs went up?”
+- “How much did I make last month after fees, refunds, and bills?”
 - “Set up my new app in RealMRR. I use Stripe for sales and Vercel for hosting.”
 - “Record a $19 USD monthly hosting bill for Papertrail starting November 1, 2026.”
 - “Show my live and sandbox sales separately.”
