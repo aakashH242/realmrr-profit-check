@@ -17,9 +17,9 @@ Read the product and check its public settings. Confirm the product and which fi
 | `percent` | Available margin and growth percentages, with amounts hidden. |
 | `off` | No financial figures. An existing directory listing can stay online. |
 
-Public figures use eligible live sources and the public reporting period. Private workspace totals can cover more data. Check the returned visibility and any public link through an anonymous view if you can.
+Public figures use eligible live sources and the public reporting period. Private workspace totals can cover more data. Check the visibility response and open its public link through an anonymous view if you can. A missing link in `list_tracked_products` alone does not confirm that a listing came down.
 
-For submitting a listing, editing its copy or FAQ, image changes, or provider-specific opt-ins, guide the user to **Public page and directory** in their product settings. A visibility change alone does not submit a directory listing. Use the labels shown in the app when explaining what a mode will publish.
+Use **Public page and directory** in product settings to submit or take down the directory listing, edit its copy, FAQ, or images, and manage provider-specific opt-ins. A visibility change alone does not submit or remove a directory listing. Use the labels shown in the app when explaining what a mode will publish.
 
 ## Rename or remove an item
 
